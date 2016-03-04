@@ -11,27 +11,27 @@ Add points to your score according to how long the cat has been exploring, subtr
 When the cat’s health is 0% or it falls in a hole, the game is over and displays the final score and option to start new game.
 
 ##C-Level goals:
--Make Object class.
--Make hole class that inherits from Object class for hole objects.  
--Design help screen/welcome screen.  
--Add functionality to calculate the score.
--Enable cheat mode (where the cat can run over holes without falling in). 
--Change cat’s speed for easy, medium, and hard levels.   
+* Make Object class.
+* Make hole class that inherits from Object class for hole objects.  
+* Design help screen/welcome screen.  
+* Add functionality to calculate the score.
+* Enable cheat mode (where the cat can run over holes without falling in). 
+* Change cat’s speed for easy, medium, and hard levels.   
 
 ##B-Level goals:
--In addition to the hole class create a class that inherits from the Object class for stationary obstacles. 
--Add functionality to save games. 
--Add functionality to load games.
--Add sound effects.
+* In addition to the hole class create a class that inherits from the Object class for stationary obstacles. 
+* Add functionality to save games. 
+* Add functionality to load games.
+* Add sound effects.
 
 ##A-Level goals:
--In addition to the other classes inheriting from the Object class create a class for moving enemies (hard level)
--Add fur ball functionality (weapon) 
--Add health bar (change it so when you run into an obstacle it just takes your
+* In addition to the other classes inheriting from the Object class create a class for moving enemies (hard level)
+* Add fur ball functionality (weapon) 
+* Add health bar (change it so when you run into an obstacle it just takes your
 
 ##Bonus:
-- Make program buildable on more than one platform. (Windows, Linux, Mac)
-- Make program be able to be played online.
+* Make program buildable on more than one platform. (Windows, Linux, Mac)
+* Make program be able to be played online.
 
 
 
