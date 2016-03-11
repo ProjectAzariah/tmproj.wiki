@@ -1,6 +1,6 @@
-Stephen: saving/loading functionality
-Katarina: GameModel.cpp
-Jonathan: Background.cpp and Event.cpp
+Stephen: saving/loading functionality   
+Katarina: GameModel.cpp   
+Jonathan: Background.cpp and Event.cpp   
 Karyn: Danger.cpp
 
 # Alpha (3/21)
