@@ -13,6 +13,6 @@ Score Class - Karyn
 Cheat Mode - Karyn   
 Easy Medium and Hard speed levels - Stephen   
 Sound - Jonathan   
-Make program buildable on more than one platform. (Windows, Linux, Mac) - Karyn and Stephen   
-Make program be able to be played online - Katarina and Jonathan   
+Make program buildable on more than one platform. (Windows, Linux, Mac) - Katarina and Jonathan   
+Make program be able to be played online - Karyn and Stephen  
 Debug
