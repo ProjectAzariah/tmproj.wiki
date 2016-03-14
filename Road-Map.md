@@ -9,7 +9,7 @@ Score Class - Stephen
 
 
 # Beta (4/04)
-
+Networking ability-Karyn
 Cheat Mode - Karyn   
 Easy Medium and Hard speed levels - Stephen   
 Sound - Jonathan   
