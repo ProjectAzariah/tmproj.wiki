@@ -3,7 +3,7 @@ Game Window functionality - Jonathan
 Cat Movement - Jonathan  
 Save/load functionality - Stephen  
 Danger Classes (holes obstacles and enemies) functionality - Karyn    
-Help/Welcome and Game Over Screen functionality - Karyn 
+Help/Welcome and Game Over Screen functionality - Karyn   
 Health and Current Score functionality - Katarina   
 Score Class - Stephen   
 
