@@ -1,0 +1,15 @@
+### Wed 03/02   
+team meeting to nail down specifics of game and get started on the project proposal   
+1.5 hrs
+### Fri 03/04   
+made github organization, repository, and on wiki page, worked on project proposal   
+2 hrs
+### Wed 03/16   
+worked on proof of concept, made start and end screen   
+4 hrs
+### Thurs 03/17 
+play again button functionality   
+20 min
+### Fri 03/21   
+added save/load buttons and pause screen, tried to make the quit screen come up when the cat got killed   
+4 hrs
