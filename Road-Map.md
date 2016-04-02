@@ -9,10 +9,10 @@ Score Class - Stephen
 
 
 # Beta (4/04)
-Networking ability-Karyn
-Cheat Mode - Karyn   
-Easy Medium and Hard speed levels - Stephen   
-Sound - Jonathan   
-Make program buildable on more than one platform. (Windows, Linux, Mac) - Katarina and Jonathan   
+Networking ability-Karyn   
+Cheat Mode - Karyn      
+Easy Medium and Hard speed levels - Stephen      
+Sound - Jonathan       
+Make program buildable on more than one platform. (Windows, Linux, Mac) - Katarina and Jonathan       
 Make program be able to be played online - Karyn and Stephen  
 Debug
