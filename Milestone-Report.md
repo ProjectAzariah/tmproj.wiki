@@ -1,0 +1,12 @@
+# Milestone Report
+## Known Bugs
+* play again button doesn't work      
+* load function doesn't work       
+* doesn't output the highest scores yet    
+        
+## Game Instructions
+* Objective: avoid harmful dogs and lawnmowers and deadly holes          
+* 'W' to jump     
+* 'D' to throw furballs     
+* Cheat Button('alt' + 'c') to cheat (or stop cheating)      
+* Cheat Button('alt' + 'p') to pause and then hit the Quit Button        
