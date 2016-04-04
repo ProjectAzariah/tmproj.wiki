@@ -17,5 +17,5 @@ added save/load buttons and pause screen, tried to make the quit screen come up 
 implemented gamemodel class and other random things i got distracted with fixing along the way that i can't remember        
 4 hrs       
 ### Sun 05/02   
-made quit screen pop up after player lost, tried to make playagain btn work, added cheating functionality              
-3 hrs
+made quit screen pop up after player lost, tried to make playagain btn work, added cheating functionality, made Beta wiki pages             
+4 hrs
