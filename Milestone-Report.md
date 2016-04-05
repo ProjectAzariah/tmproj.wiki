@@ -5,6 +5,7 @@
 * load function doesn't work       
 * doesn't output the highest scores yet
 * Game Scrolling is laggy    
+* Unknown things make it crash
         
 ## Game Instructions
 * Objective: avoid harmful dogs and lawnmowers and deadly holes          
