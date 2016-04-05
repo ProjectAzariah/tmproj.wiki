@@ -1,8 +1,10 @@
 # Milestone Report
 ## Known Bugs
-* play again button doesn't work      
+* play again button doesn't work   
+* difficulty buttons make game crash   
 * load function doesn't work       
-* doesn't output the highest scores yet    
+* doesn't output the highest scores yet
+* Game Scrolling is laggy    
         
 ## Game Instructions
 * Objective: avoid harmful dogs and lawnmowers and deadly holes          
