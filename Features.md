@@ -7,4 +7,7 @@
 * Help/Welcome and Game Over Screen functionality - Karyn       
 * Health and Current Score functionality - Karyn      
 * Score Class - Stephen    
-* Cheat Mode - Karyn       
+* Cheat Mode - Karyn      
+* Difficulty Levels - Jonathan
+* Sound - Jonathan
+ 
