@@ -6,6 +6,7 @@
 * doesn't output the highest scores yet
 * Game Scrolling is laggy    
 * Unknown things make it crash
+* hole doesn't always kill cat
         
 ## Game Instructions
 * Objective: avoid harmful dogs and lawnmowers and deadly holes          
