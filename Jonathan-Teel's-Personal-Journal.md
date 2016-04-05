@@ -52,6 +52,12 @@ Made screen resolution acceptable to project requirements
 
 2 hours
 
+# Mon 04/04
+
+Added sound and difficulties
+
+5 hours
+
 
 
 
