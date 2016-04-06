@@ -16,6 +16,11 @@ added save/load buttons and pause screen, tried to make the quit screen come up 
 ### Sat 04/02   
 implemented gamemodel class and other random things i got distracted with fixing along the way that i can't remember        
 4 hrs       
-### Sun 05/02   
+### Sun 04/03   
 made quit screen pop up after player lost, tried to make playagain btn work, added cheating functionality, made Beta wiki pages             
-4 hrs
+4 hrs       
+### Tues 04/05   
+fixed appearance of begin/pause/end screens and their transitions. Made toggle game levels work, got play again to work sometimes                    
+3.5 hrs         
+
+### Total Time: 22 hours 20 mins
