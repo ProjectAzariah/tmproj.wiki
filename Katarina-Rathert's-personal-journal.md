@@ -33,3 +33,8 @@ save functionality working/load functionality written
 worked on loading the game  
 
 3.5 hrs
+
+### 04/05
+saving and loading  
+
+1 hr
