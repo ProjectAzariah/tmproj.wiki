@@ -42,3 +42,6 @@ saving and loading
 ### 04/08
 saving and loading officially works  
 2 hrs
+### 04/09
+high score functionality  
+2 hrs
