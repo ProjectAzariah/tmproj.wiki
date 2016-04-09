@@ -45,3 +45,5 @@ saving and loading officially works
 ### 04/09
 high score functionality  
 2 hrs
+
+### Total with Rounding: 19 hours
