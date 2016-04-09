@@ -38,3 +38,7 @@ worked on loading the game
 saving and loading  
 
 1 hr
+
+### 04/08
+saving and loading officially works  
+2 hrs
