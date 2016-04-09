@@ -21,6 +21,9 @@ made quit screen pop up after player lost, tried to make playagain btn work, add
 4 hrs       
 ### Tues 04/05   
 fixed appearance of begin/pause/end screens and their transitions. Made toggle game levels work, got play again to work sometimes                    
-3.5 hrs         
+3.5 hrs    
+### Sat 04/09   
+changed event.cpp and event.h to reduce stack memory and clarify things. Fixed the play again btn. made dots go away on the cat. and other stuff that I can't remember what they were                           
+4 hrs         
 
-### Total Time: 22 hours 20 mins
+### Total Time: ___hours _____ mins
