@@ -1,5 +1,5 @@
 # Completed Features    
-##C-Level goals:
+**C-Level goals:**    
 * Make Object class.
 * Make hole class that inherits from Object class for hole objects.  
 * Design help screen/welcome screen.  
@@ -8,7 +8,7 @@
 * Enable cheat mode (where the cat can run over holes without falling in). 
 * Change cat’s speed for easy, medium, and hard levels.     
 
-##B-Level goals:
+**B-Level goals:**     
 * In addition to the hole class create a class that inherits from the Object class for stationary obstacles. 
 * Add functionality to save games. 
 * Add functionality to load games.
@@ -16,14 +16,14 @@
 * Add health bar
 * Change cheat functionality to allow cat to walk through obstacles without being affected.
 
-##A-Level goals:
+**A-Level goals:**     
 * In addition to the other classes inheriting from the Object class create a class for moving enemies
 * Add fur ball functionality (weapon) 
 * Change cheat functionality to allow cat to walk through enemies without being affected.
 
 # Uncompleted Features
 
-##Bonus:
+**Bonus:**     
 * Make program buildable on more than one platform. (Windows, Linux, Mac)
 * Make program be able to be played online.
 
@@ -55,6 +55,6 @@ Our game does not have Networked / multiuser capability
 Our game does not have cross platform build (single code base compiles on at least 2 of 3 platforms: Windows, Linux, Mac)
 
 
-## Known Bugs
+# Known Bugs
 * play again on higher difficulty speeds is buggy. It makes the health impacts of the enemies not reliable and furballs dont always kill the enemy. A lot of times when labels should be being deleted they just stop moving on the screen and get stuck there.   
 * load function doesn't has these same issues sometimes.     
