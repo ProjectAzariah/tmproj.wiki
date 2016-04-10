@@ -1,4 +1,6 @@
-# Alpha (3/21)
+# Road Map
+
+## Alpha (3/21)
 Game Window functionality - Jonathan  
 Cat Movement - Jonathan  
 Save/load functionality - Stephen  
@@ -8,7 +10,7 @@ Health and Current Score functionality - Katarina
 Score Class - Stephen   
 
 
-# Beta (4/04)
+## Beta (4/04)
 Networking ability-Karyn   
 Cheat Mode - Karyn      
 Easy Medium and Hard speed levels - Stephen      
