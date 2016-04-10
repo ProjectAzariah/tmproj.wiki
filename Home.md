@@ -1,9 +1,9 @@
 # Team Azariah Project Proposal: The Curious Cat
 
-![startscreen](https://scontent-atl3-1.xx.fbcdn.net/hphotos-xtp1/t31.0-8/12977026_661324597333035_2527927276921525673_o.jpg)
 
 ## Intro: 
 Each player is a curious cat that has decided to explore outside to quench his curiosity. The cat walks to the right of the screen at a set pace while it avoids deadly threats such as holes in the ground, dangerous objects in its way, and attacks approaching enemies with furballs to defend itself. When the cat disastrously encounters an obstacle or enemy its health is affected. If the cat’s health runs completely out or it falls into a hole, it dies, your final score is shown, and the player is asked if he wants to try again
+![startscreen](https://scontent-atl3-1.xx.fbcdn.net/hphotos-xtp1/t31.0-8/12977026_661324597333035_2527927276921525673_o.jpg)
 
 ##Details: 
 When the window opens, select easy medium or hard level (speed the cat moves at) then press start, the cat’s world appears in the window along with your score and health information.
