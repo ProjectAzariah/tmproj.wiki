@@ -1,3 +1,5 @@
+# Katarina Rathert's Personal Journal
+
 ### Wed 03/02
 team meeting to nail down specifics of game and get started on the project proposal      
  1.5 hrs
