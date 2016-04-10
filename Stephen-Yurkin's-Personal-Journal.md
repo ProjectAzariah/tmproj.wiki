@@ -28,5 +28,5 @@ Project Alpha: almost had the highscore done but was not implemented with code. 
 Project Beta: worked on bugs and highscore bugs      
 5hrs
 
-# Total Time: 21 hrs 30 mins
+### Total Time: 21 hrs 30 mins
 
