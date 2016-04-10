@@ -50,11 +50,11 @@ Our game has a save and load function
 Our game has animation and sound        
 Our game has a Help screen that tells the user how to play    
 
-
+**Uncompleted Class Requirements Extras:**  
 Our game does not have Networked / multiuser capability       
 Our game does not have cross platform build (single code base compiles on at least 2 of 3 platforms: Windows, Linux, Mac)
 
 
 # Known Bugs
-* play again on higher difficulty speeds is buggy. It makes the health impacts of the enemies not reliable and furballs dont always kill the enemy. A lot of times when labels should be being deleted they just stop moving on the screen and get stuck there.   
-* load function doesn't has these same issues sometimes.     
+* play again on higher difficulty speeds is sometimes buggy. It makes the health impacts of the enemies not reliable and furballs dont always kill the enemy. A lot of times when labels should be being deleted they just stop moving on the screen and get stuck there.   
+* load function has these same issues sometimes.     
