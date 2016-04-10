@@ -24,6 +24,9 @@ fixed appearance of begin/pause/end screens and their transitions. Made toggle g
 3.5 hrs    
 ### Sat 04/09   
 changed event.cpp and event.h to reduce stack memory and clarify things. Fixed the play again btn. made dots go away on the cat. and other stuff that I can't remember what they were                           
-4 hrs         
+4 hrs        
+### Sun 04/10   
+made cat movie start and game logo show when it loads a game. made furballs pause on pause screen and go away on quit button. Tried to fix higher speed/load bugs but failed. did the project release and personal report.                                   
+5 hrs        
 
-### Total Time: ___hours _____ mins
+### Total Time: 32 hours 20 mins
