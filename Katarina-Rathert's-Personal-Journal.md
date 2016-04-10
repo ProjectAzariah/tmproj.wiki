@@ -40,4 +40,4 @@ saving and loading officially works
 high score functionality, bug fixing        
 8 hrs
 
-# Total Time: 24 hrs
+### Total Time: 24 hrs
