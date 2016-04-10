@@ -42,8 +42,9 @@ saving and loading
 ### 04/08
 saving and loading officially works  
 2 hrs
-### 04/09
-high score functionality  
-2 hrs
 
-### Total with Rounding: 19 hours
+### 04/09
+high score functionality, bug fixing  
+8 hrs
+
+### Total with Rounding: 25 hours
