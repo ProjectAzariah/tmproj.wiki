@@ -40,4 +40,8 @@ Made screen resolution acceptable to project requirements
 Added sound and difficulties        
 5 hours
 
-###Total Time: 33 hrs 30 min
+### Fri 04/08
+Tried to fix some lag 
+3.5 hours
+
+###Total Time: 37hrs 
